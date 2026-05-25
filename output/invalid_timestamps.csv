@@ -1,0 +1,2 @@
+record_id,bike_id,trip_date,start_time,end_time,distance_km,battery_used_percent,charge_cycles,operator_name,city,status,last_updated
+3,EVB103,2026-05-01,10:00,09:30,25.0,12.0,1,Kiran,Mysuru,active,2026-05-01 10:10:00

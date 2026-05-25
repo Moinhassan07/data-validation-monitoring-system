@@ -1,0 +1,2 @@
+record_id,bike_id,trip_date,start_time,end_time,distance_km,battery_used_percent,charge_cycles,operator_name,city,status,last_updated
+7,evb106,2026-05-01,14:00,15:00,21.0,10.0,1,Nisha,Bengaluru,active,2026-05-01 15:05:00

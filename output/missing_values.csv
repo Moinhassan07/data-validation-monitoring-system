@@ -1,0 +1,2 @@
+record_id,bike_id,trip_date,start_time,end_time,distance_km,battery_used_percent,charge_cycles,operator_name,city,status,last_updated
+8,EVB107,2026-05-01,15:00,16:00,19.5,9.0,1,,Bengaluru,inactive,2026-05-01 16:10:00

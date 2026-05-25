@@ -1,0 +1,2 @@
+record_id,bike_id,trip_date,start_time,end_time,distance_km,battery_used_percent,charge_cycles,operator_name,city,status,last_updated
+12,EVB111,2026-05-01,19:00,20:00,24.0,105.0,1,Sneha,Bengaluru,active,2026-05-01 20:05:00
